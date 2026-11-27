@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deploy an application after a schema migration"
+  short_description: "Stop the application, hand the database to the DBA, and start th"
+policy:
+  allow_implicit_invocation: false

@@ -7,12 +7,13 @@ directives:
         guidance.
       - Define role boundaries and link to shared requirements and
         procedures in their owning repositories.
-      - Store each workspace-owned procedure as a separate .yaml runbook under
-        runbooks/ and link it from runbooks/README.md.
-      - Validate each runbook against the shared v15 runbook schema.
-      - Name an accountable owner for each local runbook.
-      - Keep application commands and checks in an application-owned runbook.
-      - Keep database migration steps in a DBA-owned runbook.
+      - Store each workspace task in skills/<skill-name>/SKILL.md.
+      - Match the skill folder name to its frontmatter name.
+      - Add agents/openai.yaml and set policy.allow_implicit_invocation to false.
+      - Validate each skill with Eliware Test.
+      - Name an accountable owner for each local skill.
+      - Keep application commands and checks in an application-owned skill.
+      - Keep database migration steps in a DBA-owned skill.
       - Keep cross-role release decisions in your organization's approved
         communication channel.
       - Ask Eli to select a documented recovery or forward-fix option.

@@ -35,7 +35,7 @@ Update each index when you add a file.
 
 ## Workspace
 
-Keep role guidance and local runbooks here. Keep application and database procedures in their owning repositories.
+Keep role guidance and local skills here. Keep application and database procedures in their owning repositories.
 
 ## Private distribution
 

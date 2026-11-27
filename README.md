@@ -14,7 +14,7 @@ An Eliware workspace template for indexed role guidance, ownership, communicatio
 - [Testing](#testing)
 - [Troubleshooting](#troubleshooting)
 - [Security](#security)
-- [Runbooks](#runbooks)
+- [Skills](#skills)
 - [Communication](#communication)
 - [Recovery](#recovery)
 - [Support](#support)
@@ -23,7 +23,7 @@ An Eliware workspace template for indexed role guidance, ownership, communicatio
 
 ## Features
 
-This template organizes role guidance, local procedures, decisions, and recovery steps. Each derived workspace defines its role owners and decision boundaries.
+This template organizes role guidance, task skills, decisions, and recovery steps. Each derived workspace defines its role owners and decision boundaries.
 
 ## Requirements
 
@@ -32,14 +32,14 @@ Use Node.js 26 or later and npm 12 or later for repository validation.
 ## Setup
 
 Create a repository from this template. Set its name, description, URLs, keywords, role owners, and decision boundaries.
-Replace the sample guidance and procedures with approved content for the derived workspace.
+Replace the sample guidance and skills with approved content for the derived workspace.
 Keep implementation and shared policy in their owning repositories.
 Run `npm ci` from the repository root.
 
 ## Usage
 
 Read the [workspace guide](docs/workspace-guide.md) before you adapt the template.
-Use the [runbook index](runbooks/README.md) to find the sample procedures.
+Use the [skills folder](skills/) to find the sample skills.
 Read the [release notes](RELEASE_NOTES.md) for changes in each template version.
 
 ## Development
@@ -64,14 +64,13 @@ Keep credentials, secrets, private data, and runtime state out of Git. Use an ap
 The template repository is public. `package.json` sets `private` to `true`, so npm publication is disabled.
 The template has no container publication workflow. Set source visibility and publication options for each derived repository.
 
-## Runbooks
+## Skills
 
-Store each local procedure in a separate `.yaml` file under `runbooks/`.
-List each procedure in [the runbook index](runbooks/README.md).
-Use [the workspace guide](docs/README.md) for the shared schema and adaptation steps.
+Store each task in its own standard skill folder under `skills/`.
+Use [the workspace guide](docs/workspace-guide.md) for skill structure and adaptation steps.
 
-The sample runbooks are incomplete examples.
-Replace each placeholder in a sample runbook.
+The sample skills are incomplete examples.
+Replace each placeholder in a sample skill.
 Ask the owner to confirm the completed procedure before use.
 
 ## Communication
@@ -81,7 +80,7 @@ Use GitHub Issues to name work owners and record status, blockers, and required 
 
 ## Recovery
 
-Keep workspace-specific recovery steps in local runbooks.
+Keep workspace-specific recovery steps in local skills.
 Follow the approved recovery procedure for the affected role.
 Follow the cross-role recovery procedure that your organization approves.
 

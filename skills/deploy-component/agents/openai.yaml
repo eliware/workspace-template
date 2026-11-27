@@ -1,0 +1,5 @@
+interface:
+  display_name: "Deploy an application component"
+  short_description: "Deploy one released component version to one environment."
+policy:
+  allow_implicit_invocation: false
