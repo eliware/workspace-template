@@ -1,5 +1,14 @@
 # Release Notes
 
+## 16.0.0 — 2026-11-30
+
+### Changed
+
+- Replace sample runbooks with standard task skills.
+- Update the workspace guide, README, and directives for the skills layout.
+- Upgrade `@eliware/test` to 16.0.0 and refresh locked dependencies.
+- Set the package version to 16.0.0 and update the matching lockfile metadata.
+
 ## 15.0.1 — 2026-10-26
 
 ### Changed

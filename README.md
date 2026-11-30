@@ -38,7 +38,7 @@ Run `npm ci` from the repository root.
 
 ## Usage
 
-Read the [workspace guide](docs/workspace-guide.md) before you adapt the template.
+Read the [documentation index](docs/README.md) before you adapt the template.
 Use the [skills folder](skills/) to find the sample skills.
 Read the [release notes](RELEASE_NOTES.md) for changes in each template version.
 
