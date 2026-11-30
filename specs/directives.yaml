@@ -1,4 +1,4 @@
-version: "15.0"
+version: "16.0"
 description: Baseline workspace guidance for repositories created from this template.
 directives:
   - id: E-20.0
