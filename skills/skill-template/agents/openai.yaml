@@ -1,0 +1,5 @@
+interface:
+  display_name: "Create a workspace skill"
+  short_description: "Create a focused task skill for a workspace"
+policy:
+  allow_implicit_invocation: false

@@ -32,14 +32,14 @@ Use Node.js 26 or later and npm 12 or later for repository validation.
 ## Setup
 
 Create a repository from this template. Set its name, description, URLs, keywords, role owners, and decision boundaries.
-Replace the sample guidance and skills with approved content for the derived workspace.
+Replace the sample guidance and skill with approved content for the derived workspace.
 Keep implementation and shared policy in their owning repositories.
 Run `npm ci` from the repository root.
 
 ## Usage
 
 Read the [documentation index](docs/README.md) before you adapt the template.
-Use the [skills folder](skills/) to find the sample skills.
+Use [skill-template](skills/skill-template/SKILL.md) to create task skills.
 Read the [release notes](RELEASE_NOTES.md) for changes in each template version.
 
 ## Development
@@ -69,9 +69,8 @@ The template has no container publication workflow. Set source visibility and pu
 Store each task in its own standard skill folder under `skills/`.
 Use [the workspace guide](docs/workspace-guide.md) for skill structure and adaptation steps.
 
-The sample skills are incomplete examples.
-Replace each placeholder in a sample skill.
-Ask the owner to confirm the completed procedure before use.
+Use `skill-template` to create new workspace skills.
+Confirm each task procedure with its owner before use.
 
 ## Communication
 

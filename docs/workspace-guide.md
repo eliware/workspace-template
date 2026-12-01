@@ -19,7 +19,7 @@ Use the approved communication channel for cross-role release decisions and comp
 3. Keep `private` set to `true`. This value prevents npm publication.
 4. Update the root README with the workspace purpose, role, owner, and decision boundaries.
 5. Replace this guide with documentation for the derived repository.
-6. Replace or remove each sample skill before you use it.
+6. Adapt `skill-template` for the derived workspace or remove it when it no longer applies.
 7. Keep secrets, private data, decrypted data, and runtime state out of Git.
 
 The repository contains these maintained areas:
@@ -57,14 +57,12 @@ Keep essential limits and decision boundaries in `SKILL.md`.
 Link to procedures in their owning repositories. Do not copy them.
 Add supporting files only for task guidance that the skill needs.
 
-The template includes these example skills:
+The template includes this skill:
 
-| Skill                          | Purpose                                                              |
-| ------------------------------ | -------------------------------------------------------------------- |
-| `deploy-component`             | Shows a component deployment with owner-provided values and checks.  |
-| `application-schema-migration` | Shows an application deployment that waits for DBA migration checks. |
+| Skill            | Purpose                                                  |
+| ---------------- | -------------------------------------------------------- |
+| `skill-template` | Creates a focused skill for one approved workspace task. |
 
-These examples are incomplete. Replace them with approved guidance before use.
 Confirm task ownership, approval requirements, commands, targets, checks, and recovery options with their owners.
 
 ## Task failures
