@@ -9,6 +9,7 @@
 ### Changed
 
 - Replace sample runbooks with standard task skills and update the workspace guide and README.
+- Expand the workspace guide and documentation index with setup, ownership, skill, decision, validation, and data guidance.
 - Upgrade `@eliware/test` to 17.0.0 and refresh its locked dependencies.
 - Set the package version to 17.0.0 and update the matching lockfile metadata.
 - Set the workspace directive version to 17.0.
