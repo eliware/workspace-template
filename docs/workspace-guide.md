@@ -1,45 +1,49 @@
 # Workspace Guide
 
-Use this guide to create and maintain a private workspace repository from this template.
+Use this guide to create and maintain a workspace repository from this template.
 
 > Replace this guide with end-user documentation for each derived workspace.
 
 ## Purpose and ownership
 
-A workspace repository stores role guidance, decisions, and task skills. It does not own application code or company-wide policy.
+A workspace stores role guidance, decisions, and task skills. It does not own application code or company-wide policy.
 
-Keep each requirement and procedure with its owner. Refer to shared guidance from its source.
+Keep each requirement and procedure with its owner. Link to its source. Do not copy shared guidance.
 Keep application commands and checks in application-owned skills. Keep database migration steps in DBA-owned skills.
 Use the approved communication channel for cross-role release decisions and company-wide procedures.
 
-## Create a workspace repository
+## Create a workspace
 
-1. Create a private repository from this template.
+1. Create a repository from this template with the visibility that the organization approves.
 2. Set the repository name, description, URLs, and keywords in `package.json`.
-3. Keep `private` set to `true`. This value prevents npm publication.
+3. Keep `private` set to `true` to prevent npm publication.
 4. Update the root README with the workspace purpose, role, owner, and decision boundaries.
-5. Replace this guide with documentation for the derived repository.
-6. Adapt `skill-template` for the derived workspace or remove it when it no longer applies.
-7. Keep secrets, private data, decrypted data, and runtime state out of Git.
+5. Replace this guide with documentation for the derived workspace.
+6. Adapt `skill-template` for the derived workspace or remove it when it does not apply.
+7. Keep credentials, private data, decrypted data, and runtime state out of Git.
 
-The repository contains these maintained areas:
+The `private` package value controls npm publication. It does not control GitHub repository visibility.
 
-| Path           | Purpose                                                               |
-| -------------- | --------------------------------------------------------------------- |
-| `README.md`    | Introduces the workspace and its ownership boundaries.                |
-| `AGENTS.md`    | Gives repository-level instructions to maintainers and coding agents. |
-| `docs/`        | Contains end-user documentation for the workspace.                    |
-| `specs/`       | Contains structured requirements and its index.                       |
-| `skills/`      | Contains standard skills for workspace tasks.                         |
-| `package.json` | Defines the private package metadata and validation commands.         |
+## Repository layout
+
+| Path           | Purpose                                                         |
+| -------------- | --------------------------------------------------------------- |
+| `README.md`    | Introduces the workspace and its ownership boundaries.          |
+| `AGENTS.md`    | Gives repository instructions to maintainers and coding agents. |
+| `docs/`        | Contains end-user documentation and its index.                  |
+| `specs/`       | Contains structured requirements and its index.                 |
+| `skills/`      | Contains standard skills for workspace tasks.                   |
+| `package.json` | Defines package metadata and validation commands.               |
+
+Read [the documentation index](README.md) for maintained documents. Read [the specifications index](../specs/README.md) for authoritative workspace requirements.
 
 ## Define roles and boundaries
 
-Name the owner for each local task. State which decisions each role can make.
+Name the owner for each workspace task. State which decisions each role can make.
 Name the owner for every other decision.
-Name required inputs, expected results, and escalation contacts for each skill.
+Name each skill's required inputs, expected results, and escalation contact.
 
-Keep shared policy in its owning repository. Link to the source document and identify the owning team or role.
+Keep shared policy in its owning repository. Link to its source and name the owning team or role.
 Record durable workspace decisions in indexed specifications.
 Use GitHub Issues to name work owners and record status, blockers, and required actions.
 
@@ -47,52 +51,44 @@ Use GitHub Issues to name work owners and record status, blockers, and required 
 
 Store each workspace task in `skills/<skill-name>/SKILL.md`.
 Use lowercase letters, digits, and single hyphens in each skill name.
-Make each skill directory name match the `name` value in its YAML frontmatter.
+Match each skill folder name to its frontmatter `name` value.
 Write a short `description` that states the task and when the skill applies.
-Use `agents/openai.yaml` for interface metadata and set `policy.allow_implicit_invocation` to `false` for explicit-only invocation.
+Add `agents/openai.yaml` and set `policy.allow_implicit_invocation` to `false` for explicit invocation.
 
-Write skill instructions in Markdown.
-Name the owner, scope, prerequisites, and required checks.
-Keep essential limits and decision boundaries in `SKILL.md`.
-Link to procedures in their owning repositories. Do not copy them.
-Add supporting files only for task guidance that the skill needs.
+Write skill instructions in Markdown. Name the task owner, scope, prerequisites, procedure, stop conditions, and expected result.
+Describe how to verify each required result.
+Link to procedures in their owning repositories. Do not copy shared rules into a skill.
+Add supporting files only when the task needs a maintained template, reference, or helper.
 
-The template includes this skill:
+The template includes [skill-template](../skills/skill-template/SKILL.md). Use it to create one skill for an approved workspace task.
+Confirm ownership, approvals, commands, targets, checks, and recovery steps with the task owner.
 
-| Skill            | Purpose                                                  |
-| ---------------- | -------------------------------------------------------- |
-| `skill-template` | Creates a focused skill for one approved workspace task. |
+## Record decisions and task failures
 
-Confirm task ownership, approval requirements, commands, targets, checks, and recovery options with their owners.
-
-## Task failures
-
+Use specifications for durable workspace decisions. Keep each decision in its authoritative location.
 Use the approved communication channel for cross-role communication and company-wide procedures.
-Use GitHub Issues to name work owners and record status, blockers, and required actions.
+Use GitHub Issues to name work owners and record blockers.
 Follow the approved recovery procedure for the affected role.
 Do not select a recovery or forward-fix option unless the responsible owner directs you to a documented procedure.
 
 ## Validate changes
 
 Use Node.js 26 or later and npm 12 or later.
-
 Run `npm ci` from the repository root to install locked dependencies.
-
-Run `npm test` to validate all selected repository checks.
+Run `npm test` to validate the selected repository checks.
 
 Run `npm run lint` for lint checks.
-
 Run `npm run format:check` to check formatting.
-
 Run `npm run format` to format files.
-
 Run `npm run audit` for dependency checks.
 
 The CI workflow runs `npm ci` and `npm test` on pushes and pull requests to `main`.
-If installation fails, install the required Node.js and npm versions.
+If installation fails, use the required Node.js and npm versions.
 If validation fails, read the reported file and rule. Correct the source document and run `npm test` again.
 
-## Workspace information
+## Workspace data safety
 
-Keep the repository private. Keep credentials, secrets, decrypted data, private information, and machine-specific state out of Git.
-Use an approved secret store for secret values. Do not put secret values in skills, examples, issues, or logs.
+Keep the repository's visibility at the level that the organization approves.
+Keep credentials, secrets, private data, decrypted data, and runtime state out of Git.
+Use an approved secret store for each secret value.
+Do not put secret values in skills, examples, issues, or logs.
