@@ -1,13 +1,18 @@
 # Release Notes
 
-## 16.0.0 — 2026-11-30
+## 17.0.0 — 2026-12-04
+
+### Added
+
+- Add a standard skill template for task-specific workspace guidance.
 
 ### Changed
 
-- Replace sample runbooks with standard task skills.
-- Update the workspace guide, README, and directives for the skills layout.
-- Upgrade `@eliware/test` to 16.0.0 and refresh locked dependencies.
-- Set the package version to 16.0.0 and update the matching lockfile metadata.
+- Replace sample runbooks with standard task skills and update the workspace guide and README.
+- Upgrade `@eliware/test` to 17.0.0 and refresh its locked dependencies.
+- Set the package version to 17.0.0 and update the matching lockfile metadata.
+- Set the workspace directive version to 17.0.
+- Allow `.env.example` files at the repository root and in nested folders.
 
 ## 15.0.1 — 2026-10-26
 

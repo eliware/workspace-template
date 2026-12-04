@@ -16,7 +16,6 @@ An Eliware workspace template for indexed role guidance, ownership, communicatio
 - [Security](#security)
 - [Skills](#skills)
 - [Communication](#communication)
-- [Recovery](#recovery)
 - [Support](#support)
 - [Links](#links)
 - [License](#license)
@@ -76,12 +75,6 @@ Confirm each task procedure with its owner before use.
 
 Use your organization's approved communication channel for cross-role release decisions and company-wide procedures.
 Use GitHub Issues to name work owners and record status, blockers, and required actions.
-
-## Recovery
-
-Keep workspace-specific recovery steps in local skills.
-Follow the approved recovery procedure for the affected role.
-Follow the cross-role recovery procedure that your organization approves.
 
 ## Support
 

@@ -1,6 +1,6 @@
 {
   "name": "@eliware/workspace-template",
-  "version": "16.0.0",
+  "version": "17.0.0",
   "type": "module",
   "description": "An Eliware workspace template for indexed role guidance, ownership, communication, and recovery.",
   "keywords": [
@@ -23,7 +23,7 @@
     "npm": ">=12"
   },
   "devDependencies": {
-    "@eliware/test": "^16.0.0"
+    "@eliware/test": "^17.0.0"
   },
   "jest": {
     "testEnvironment": "node",
@@ -72,7 +72,7 @@
     "url": "https://github.com/eliware/workspace-template/issues"
   },
   "eliware": {
-    "id": "E-20",
+    "id": "E-10",
     "apply": [
       "general",
       "workspace",
