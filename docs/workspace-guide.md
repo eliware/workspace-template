@@ -65,7 +65,10 @@ Confirm ownership, approvals, commands, targets, checks, and recovery steps with
 
 ## Record decisions and task failures
 
-Use specifications for durable workspace decisions. Keep each decision in its authoritative location.
+Before you record a decision, check its owning repository and the existing workspace specifications.
+Record only decisions that the workspace owns.
+Add each new specification to `specs/README.md`.
+
 Use the approved communication channel for cross-role communication and company-wide procedures.
 Use GitHub Issues to name work owners and record blockers.
 Follow the approved recovery procedure for the affected role.
