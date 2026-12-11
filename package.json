@@ -1,14 +1,16 @@
 {
   "name": "@eliware/workspace-template",
-  "version": "17.0.0",
+  "version": "18.0.0",
   "type": "module",
-  "description": "An Eliware workspace template for indexed role guidance, ownership, communication, and recovery.",
+  "description": "Provides a template for private Eliware workspaces with role guidance, ownership rules, task skills, and recovery procedures.",
   "keywords": [
-    "eliware",
-    "workspace-template",
-    "workspace",
-    "starter",
-    "template"
+    "decision-records",
+    "operations",
+    "ownership",
+    "recovery",
+    "role-guidance",
+    "task-skills",
+    "workspace-template"
   ],
   "private": true,
   "scripts": {
@@ -23,7 +25,7 @@
     "npm": ">=12"
   },
   "devDependencies": {
-    "@eliware/test": "^17.0.0"
+    "@eliware/test": "^18.0.0"
   },
   "jest": {
     "testEnvironment": "node",

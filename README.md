@@ -2,7 +2,7 @@
 
 ## @eliware/workspace-template [![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/eliware/workspace-template/blob/main/LICENSE) [![CI](https://github.com/eliware/workspace-template/actions/workflows/ci.yaml/badge.svg)](https://github.com/eliware/workspace-template/actions/workflows/ci.yaml)
 
-An Eliware workspace template for indexed role guidance, ownership, communication, and recovery.
+Provides a template for private Eliware workspaces with role guidance, ownership rules, task skills, and recovery procedures.
 
 ## Table of Contents
 
@@ -22,7 +22,7 @@ An Eliware workspace template for indexed role guidance, ownership, communicatio
 
 ## Features
 
-This template organizes role guidance, task skills, decisions, and recovery steps. Each derived workspace defines its role owners and decision boundaries.
+This template provides private Eliware workspaces with role guidance, ownership rules, task skills, and recovery procedures.
 
 ## Requirements
 
