@@ -4,9 +4,8 @@
 
 ### Changed
 
-- Upgrade the workspace validation dependency to 19.0.0 and refresh locked dependencies.
-- Set the workspace directive version to 19.0.
-- Set the package version to 19.0.0 and update the matching lockfile metadata.
+- Upgrade `@eliware/test` to 19.0.0 and set the workspace directive version to 19.0.
+- Document the Knit branch-push workflow with its target, commands, and timeout.
 
 ## 18.0.0 — 2026-12-11
 

@@ -26,14 +26,15 @@ The `private` package value controls npm publication. It does not control GitHub
 
 ## Repository layout
 
-| Path           | Purpose                                                         |
-| -------------- | --------------------------------------------------------------- |
-| `README.md`    | Introduces the workspace and its ownership boundaries.          |
-| `AGENTS.md`    | Gives repository instructions to maintainers and coding agents. |
-| `docs/`        | Contains end-user documentation and its index.                  |
-| `specs/`       | Contains structured requirements and its index.                 |
-| `skills/`      | Contains standard skills for workspace tasks.                   |
-| `package.json` | Defines package metadata and validation commands.               |
+| Path                | Purpose                                                         |
+| ------------------- | --------------------------------------------------------------- |
+| `README.md`         | Introduces the workspace and its ownership boundaries.          |
+| `AGENTS.md`         | Gives repository instructions to maintainers and coding agents. |
+| `docs/`             | Contains end-user documentation and its index.                  |
+| `specs/`            | Contains structured requirements and its index.                 |
+| `skills/`           | Contains standard skills for workspace tasks.                   |
+| `package.json`      | Defines package metadata and validation commands.               |
+| `.knit/deploy.yaml` | Defines commands that Knit runs for branch pushes.              |
 
 Read [the documentation index](README.md) for maintained documents. Read [the specifications index](../specs/README.md) for authoritative workspace requirements.
 
@@ -88,6 +89,16 @@ Run `npm run audit` for dependency checks.
 The CI workflow runs `npm ci` and `npm test` on pushes and pull requests to `main`.
 If installation fails, use the required Node.js and npm versions.
 If validation fails, read the reported file and rule. Correct the source document and run `npm test` again.
+
+## Deploy the workspace
+
+Knit reads `.knit/deploy.yaml` at the pushed commit for branch pushes. It runs configured deployments and commands in order.
+
+This repository uses the `dev` target and `/eliware/workspace-template` working directory. Knit runs `git pull`, `npm ci`, and `npm test` there.
+
+The configured timeout is 300,000 milliseconds for each remote command. Confirm the target and working directory with the owner before adapting this configuration.
+
+Read the [Knit configuration guide](https://github.com/eliware/knit/blob/main/docs/knit-config-guide.md) before you change `.knit/deploy.yaml`.
 
 ## Workspace data safety
 
