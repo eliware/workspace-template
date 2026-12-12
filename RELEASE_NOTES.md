@@ -1,5 +1,13 @@
 # Release Notes
 
+## 19.0.0 — 2026-12-12
+
+### Changed
+
+- Upgrade the workspace validation dependency to 19.0.0 and refresh locked dependencies.
+- Set the workspace directive version to 19.0.
+- Set the package version to 19.0.0 and update the matching lockfile metadata.
+
 ## 18.0.0 — 2026-12-11
 
 ### Changed
