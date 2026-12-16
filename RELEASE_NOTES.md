@@ -1,5 +1,13 @@
 # Release Notes
 
+## 19.2.0 — 2026-12-16
+
+### Changed
+
+- Upgrade `@eliware/test` to 19.2.0 and refresh locked dependencies.
+- Scope `glob` and `minimatch` overrides to `@eliware/test`.
+- Set the package version to 19.2.0 and the workspace directive version to 19.2.
+
 ## 19.0.0 — 2026-12-12
 
 ### Changed
