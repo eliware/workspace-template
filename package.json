@@ -1,6 +1,6 @@
 {
   "name": "@eliware/workspace-template",
-  "version": "20.1.0",
+  "version": "21.0.0",
   "type": "module",
   "description": "Provides a template for private Eliware workspaces with role guidance, ownership rules, task skills, and recovery procedures.",
   "keywords": [
@@ -25,7 +25,7 @@
     "npm": ">=12"
   },
   "devDependencies": {
-    "@eliware/test": "^20.1.0"
+    "@eliware/test": "^21.0.0"
   },
   "jest": {
     "testEnvironment": "node",

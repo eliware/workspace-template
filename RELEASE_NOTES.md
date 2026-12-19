@@ -1,5 +1,12 @@
 # Release Notes
 
+## 21.0.0 — 2026-12-18
+
+### Changed
+
+- Upgrade `@eliware/test` to 21.0.0 and refresh locked dependencies.
+- Set the package version to 21.0.0 and workspace directive version to 21.0.
+
 ## 20.1.0 — 2026-12-17
 
 ### Changed
